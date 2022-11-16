@@ -40,5 +40,31 @@ The Appointment organizer is the primary view on which we wish to focus. If time
 
 # Models
 
+`Organizer`
+- TODO
+
+`Appointment`
+- TODO
+
+`Patient`
+- TODO
+
 
 # Routes
+
+`Organizer`
+- Create a new organizer (when they sign up)
+- add an appointment to an organizer's list of appointments
+- remove an appointment from an organizer's list of appointments
+
+`Appointment`
+- Create a new appointment
+- Add or remove a `Patient` to/from the appointment
+- Update the appointment (time? location? description?)
+- Delete the appointment (also remove the appointment from the `Patient`'s and `Organizer`'s list of appointments)
+- Update the Organizer associated with the appointment
+
+`Patient`
+- Create a new patient
+- Update the patient's information (not sure what we want to capture in the model)
+- Add/delete an `Appointment` from the `Patient`'s list of appointments
