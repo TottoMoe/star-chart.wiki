@@ -57,7 +57,11 @@ The Appointment organizer is the primary view on which we wish to focus. If time
 - add an appointment to an organizer's list of appointments
 - Reschedule/Remove an appointment from an organizer's list of appointments
 - Create a new patient
+-Add/Remove user from list of appointment
 
+`Patient/User`
+- Update the patient's information (Personal info: phone, address, ...)
+- Select/cancel/Reschedule an `Appointment` from the `Patient`'s list of appointments
 
 `Appointment/Meeting`
 - Create a new appointment
@@ -65,7 +69,3 @@ The Appointment organizer is the primary view on which we wish to focus. If time
 - Update the appointment (time? location? description?)
 - Delete the appointment (also remove the appointment from the `Patient`'s and `Organizer`'s list of appointments)
 - Update the Organizer associated with the appointment
-
-`Patient/User`
-- Update the patient's information (not sure what we want to capture in the model)
-- Select/delete/Reschedule an `Appointment` from the `Patient`'s list of appointments
