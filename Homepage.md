@@ -56,6 +56,8 @@ The Appointment organizer is the primary view on which we wish to focus. If time
 - Create a new organizer (when they sign up)
 - add an appointment to an organizer's list of appointments
 - remove an appointment from an organizer's list of appointments
+- Create a new patient
+
 
 `Appointment/Meeting`
 - Create a new appointment
@@ -65,6 +67,5 @@ The Appointment organizer is the primary view on which we wish to focus. If time
 - Update the Organizer associated with the appointment
 
 `Patient/User`
-- Create a new patient
 - Update the patient's information (not sure what we want to capture in the model)
-- Add/delete an `Appointment` from the `Patient`'s list of appointments
+- Select/delete an `Appointment` from the `Patient`'s list of appointments
